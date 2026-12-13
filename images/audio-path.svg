@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" font-family="Helvetica, Arial, sans-serif">
+  <title>RAGANA audio path</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ece5d2"/>
+    </marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e8bf68"/>
+    </marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e0664f"/>
+    </marker>
+    <style>
+      .box{fill:#151513;stroke:#d9d0b8;stroke-width:1.5}
+      .ins{fill:#151513;stroke:#e8bf68;stroke-width:2}
+      .h{fill:#ece5d2;font-size:15px;font-weight:700;text-anchor:middle}
+      .s{fill:#8a8476;font-size:11px;text-anchor:middle}
+      .gh{fill:#e8bf68;font-size:15px;font-weight:700;text-anchor:middle}
+      .w{fill:none;stroke:#ece5d2;stroke-width:2}
+      .snd{fill:none;stroke:#e8bf68;stroke-width:1.6;stroke-dasharray:6 4}
+      .mod{fill:none;stroke:#e0664f;stroke-width:1.4;stroke-dasharray:4 4}
+      .lab{fill:#8a8476;font-size:11px}
+      .lane{fill:#8a8476;font-size:12px;font-weight:700;letter-spacing:.12em}
+    </style>
+  </defs>
+  <rect width="980" height="560" fill="#0c0c0b"/>
+
+  <text x="24" y="34" fill="#ece5d2" font-size="20" font-weight="700">RAGANA audio path</text>
+  <text x="24" y="54" class="lab" font-size="12">Each timbre, A to D, runs the chain at the top. The four meet on the bus.</text>
+
+  <!-- the timbre: row 1 -->
+  <text x="24" y="86" class="lane">EACH TIMBRE  A · B · C · D</text>
+  <rect class="box" x="24" y="100" width="160" height="56" rx="5"/>
+  <text class="h" x="104" y="124">ENGINE</text>
+  <text class="s" x="104" y="142" style="font-size:10px">SPIGA · MODAL · SWARM · WSHP</text>
+
+  <rect class="box" x="214" y="100" width="120" height="56" rx="5"/>
+  <text class="h" x="274" y="124">AMP</text>
+  <text class="s" x="274" y="142">AHD × VOL</text>
+
+  <rect class="box" x="384" y="186" width="140" height="56" rx="5"/>
+  <text class="h" x="454" y="210">TIME</text>
+  <text class="s" x="454" y="228">delay (TIME send)</text>
+
+  <circle cx="564" cy="128" r="11" fill="#151513" stroke="#d9d0b8" stroke-width="1.5"/>
+  <text x="564" y="133" fill="#ece5d2" font-size="14" text-anchor="middle">+</text>
+
+  <rect class="box" x="600" y="100" width="110" height="56" rx="5"/>
+  <text class="h" x="655" y="124">RES</text>
+  <text class="s" x="655" y="142">resonator (RES send)</text>
+
+  <rect class="ins" x="740" y="100" width="216" height="56" rx="5"/>
+  <text class="gh" x="848" y="124">GLUE · VELNS · SAT</text>
+  <text class="s" x="848" y="142">insert, before the filter</text>
+
+  <!-- row 1 wires -->
+  <path class="w" d="M184,128 H212" marker-end="url(#a)"/>
+  <path class="w" d="M334,128 H551" marker-end="url(#a)"/>
+  <text class="lab" x="420" y="120">dry, kept whole</text>
+  <path class="w" d="M360,128 V214 H382" marker-end="url(#a)"/>
+  <path class="w" d="M524,214 H564 V141" marker-end="url(#a)"/>
+  <path class="w" d="M575,128 H598" marker-end="url(#a)"/>
+  <path class="w" d="M710,128 H738" marker-end="url(#a)"/>
+
+  <!-- the timbre: row 2, right to left -->
+  <rect class="box" x="740" y="286" width="216" height="56" rx="5"/>
+  <text class="h" x="848" y="310">FILTER</text>
+  <text class="s" x="848" y="328">low-pass · drive · its own AD · key track</text>
+
+  <rect class="box" x="560" y="286" width="150" height="56" rx="5"/>
+  <text class="h" x="635" y="310">LPG</text>
+  <text class="s" x="635" y="328">closes after the AHD</text>
+
+  <rect class="box" x="390" y="286" width="140" height="56" rx="5"/>
+  <text class="h" x="460" y="310">PAN</text>
+  <text class="s" x="460" y="328">fixed per timbre</text>
+
+  <path class="w" d="M848,156 V284" marker-end="url(#a)"/>
+  <path class="w" d="M740,314 H712" marker-end="url(#a)"/>
+  <path class="w" d="M560,314 H532" marker-end="url(#a)"/>
+
+  <!-- modulation -->
+  <rect class="box" x="24" y="196" width="130" height="46" rx="5" style="stroke:#e0664f"/>
+  <text class="h" x="89" y="216" style="fill:#e0664f;font-size:13px">LFO · S+H · AGIT</text>
+  <text class="s" x="89" y="232">any knob · XMOD: pitch</text>
+  <path class="mod" d="M89,196 V158" marker-end="url(#r)"/>
+  <path class="mod" d="M454,242 V266 H170 V158" marker-end="url(#r)"/>
+  <text class="lab" x="200" y="261" style="fill:#e0664f">SPIGA hears its own echoes (TINT, AINT)</text>
+  <text class="lab" x="838" y="180" text-anchor="end" style="fill:#e0664f">VELNS modulator: A, B, C, D, A+B or all</text>
+
+  <!-- to the bus -->
+  <path class="w" d="M390,314 H54 V434" marker-end="url(#a)"/>
+  <path class="snd" d="M460,342 V392 H190 V432" marker-end="url(#g)"/>
+  <text class="lab" x="300" y="386" style="fill:#e8bf68">reverb send (VERB)</text>
+
+  <!-- the bus -->
+  <text x="24" y="420" class="lane">BUS</text>
+  <circle cx="54" cy="462" r="16" fill="#151513" stroke="#d9d0b8" stroke-width="1.5"/>
+  <text x="54" y="468" fill="#ece5d2" font-size="16" text-anchor="middle">Σ</text>
+
+  <rect class="box" x="110" y="434" width="150" height="56" rx="5"/>
+  <text class="h" x="185" y="458">+ REVERB</text>
+  <text class="s" x="185" y="476">decay · damp · size · pre</text>
+
+  <rect class="box" x="288" y="434" width="130" height="56" rx="5"/>
+  <text class="h" x="353" y="458">GLUE</text>
+  <text class="s" x="353" y="476">if POS is AFTER</text>
+
+  <rect class="box" x="446" y="434" width="120" height="56" rx="5"/>
+  <text class="h" x="506" y="458">CRUNCH</text>
+  <text class="s" x="506" y="476">4-bit ADPCM</text>
+
+  <rect class="box" x="594" y="434" width="100" height="56" rx="5"/>
+  <text class="h" x="644" y="458">DRIVE</text>
+
+  <rect class="box" x="722" y="434" width="100" height="56" rx="5"/>
+  <text class="h" x="772" y="458">LIMITER</text>
+  <text class="s" x="772" y="476">soft</text>
+
+  <rect class="box" x="850" y="434" width="106" height="56" rx="5"/>
+  <text class="h" x="903" y="458">MASTER</text>
+  <text class="s" x="903" y="476">the FM-1's knob</text>
+
+  <path class="w" d="M70,462 H108" marker-end="url(#a)"/>
+  <path class="w" d="M260,462 H286" marker-end="url(#a)"/>
+  <path class="w" d="M418,462 H444" marker-end="url(#a)"/>
+  <path class="w" d="M566,462 H592" marker-end="url(#a)"/>
+  <path class="w" d="M694,462 H720" marker-end="url(#a)"/>
+  <path class="w" d="M822,462 H848" marker-end="url(#a)"/>
+
+  <!-- legend -->
+  <path class="w" d="M24,530 H54"/><text class="lab" x="62" y="534">sound</text>
+  <path class="snd" d="M120,530 H150"/><text class="lab" x="158" y="534">reverb send</text>
+  <path class="mod" d="M250,530 H280"/><text class="lab" x="288" y="534">modulation</text>
+  <rect x="380" y="522" width="30" height="16" rx="3" class="ins"/><text class="lab" x="418" y="534">GLUE (POS BEFORE) and VELNS work inside each timbre</text>
+</svg>
